@@ -4,3 +4,4 @@ Problème : la VM déplacée hors de OneDrive a perdu un fichier de snapshot ; r
 J2(23/11) : compte d'azure activée avec l'obtention de l'abonnement qui offre 100$ pour 1 an.
 Trouver la région qui va marché pour moi et perdre un jour dans la recherche de la zone qui marchera pour moi avec mon abonnement ; trouvée en shell d'azure. Leçon : shell des sites aide pour résoudre les problèmes.
 J3(25/11) : Kali en 198.51.100.66, ping et nmap vers FW-SIEGE OK ; règle temporaire ICMP à supprimer au J6.
+J4(26/11) : Debian installé.
