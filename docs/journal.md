@@ -5,3 +5,6 @@ J2(23/11) : compte d'azure activée avec l'obtention de l'abonnement qui offre 1
 Trouver la région qui va marché pour moi et perdre un jour dans la recherche de la zone qui marchera pour moi avec mon abonnement ; trouvée en shell d'azure. Leçon : shell des sites aide pour résoudre les problèmes.
 J3(25/11) : Kali en 198.51.100.66, ping et nmap vers FW-SIEGE OK ; règle temporaire ICMP à supprimer au J6.
 J4(26/11) : Debian installé.
+J5(27/11) : FW-CLINIQUE configurée (WAN, LAN, hostname, DNS), sortie Internet vérifiée.
+Problème : adaptateur Windows VMnet3 en .1 (conflit, corrigé en .2) ; passerelle saisie en 192.51.100.2 au lieu de 198.51.100.2 (corrigée) ; clavier de la console en QWERTY.
+
