@@ -8,3 +8,4 @@ J4(26/11) : Debian installé.
 J5(27/11) : FW-CLINIQUE configurée (WAN, LAN, hostname, DNS), sortie Internet vérifiée.
 Problème : adaptateur Windows VMnet3 en .1 (conflit, corrigé en .2) ; passerelle saisie en 192.51.100.2 au lieu de 198.51.100.2 (corrigée) ; clavier de la console en QWERTY.
 
+
