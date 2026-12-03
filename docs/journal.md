@@ -1,12 +1,14 @@
 # Journal de bord ASSAS
 J1 (21/11) : réseaux VMware créés (VMnet2 10.20.10.0/24, VMnet3 10.21.10.0/24, VMnet8 198.51.100.0/24) ; pfSense installé et configuré (FW-SIEGE : WAN 198.51.100.10, LAN 10.20.10.1) ; assistant terminé, ping 1.1.1.1 OK ; kali installé.
-Problème : la VM déplacée hors de OneDrive a perdu un fichier de snapshot ; réparée en pointant le .vmx vers le disque de base. Leçon : garder les VM dans C:\VM, éviter les snapshots en cascade.
+Problèmes : la VM déplacée hors de OneDrive a perdu un fichier de snapshot ; réparée en pointant le .vmx vers le disque de base. Leçon : garder les VM dans C:\VM, éviter les snapshots en cascade.
 J2(23/11) : compte d'azure activée avec l'obtention de l'abonnement qui offre 100$ pour 1 an.
 Trouver la région qui va marché pour moi et perdre un jour dans la recherche de la zone qui marchera pour moi avec mon abonnement ; trouvée en shell d'azure. Leçon : shell des sites aide pour résoudre les problèmes.
 J3(25/11) : Kali en 198.51.100.66, ping et nmap vers FW-SIEGE OK ; règle temporaire ICMP à supprimer au J6.
 J4(26/11) : Debian installé.
 J5(27/11) : FW-CLINIQUE configurée (WAN, LAN, hostname, DNS), sortie Internet vérifiée.
-Problème : adaptateur Windows VMnet3 en .1 (conflit, corrigé en .2) ; passerelle saisie en 192.51.100.2 au lieu de 198.51.100.2 (corrigée) ; clavier de la console en QWERTY.
+Problèmes : adaptateur Windows VMnet3 en .1 (conflit, corrigé en .2) ; passerelle saisie en 192.51.100.2 au lieu de 198.51.100.2 (corrigée) ; clavier de la console en QWERTY.
 J6(30/11) J4: Génération de la clé partagée ; Bitwarden installé pour la gestion des mots de passe de comme de PSK(Pre-Shared Key) ; FW-SIEGE : phase 1 et phase 2 & FW-clinique : phase 1 et phase 2 configurées ; Règles IPsec établi ; connection établi entre les deux pare-feu.
-Problème : mot de passe de pfsense oublié ; réparée à travers la console en tappant 3 et actualiser le mot de passe.
+Problèmes : mot de passe de pfsense oublié ; réparée à travers la console en tappant 3 et actualiser le mot de passe.
 J7(02/11) J5: ping PC-CLINIQUE vers 10.20.10.1 à travers le tunnel (0 % de perte), traceroute en 2 sauts (10.21.10.1 puis 10.20.10.1), capture du trafic ESP sur le WAN (2 SPI, seq 1 à 5, aucun ICMP lisible), compteurs IPsec relevés, configurations exportées.
+J8(03/11) J6: Fait : alias, matrice des flux sur FW-CLINIQUE (règles 1 à 7 + NTP), flux autorisés testés (ping et HTTPS siège, web), flux interdit bloqué et journalisé (nc port 4444, règle « Refus final »).
+Problèmes : NTP bloqué (autorisé ensuite).
