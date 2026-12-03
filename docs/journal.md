@@ -7,6 +7,6 @@ J3(25/11) : Kali en 198.51.100.66, ping et nmap vers FW-SIEGE OK ; règle tempor
 J4(26/11) : Debian installé.
 J5(27/11) : FW-CLINIQUE configurée (WAN, LAN, hostname, DNS), sortie Internet vérifiée.
 Problème : adaptateur Windows VMnet3 en .1 (conflit, corrigé en .2) ; passerelle saisie en 192.51.100.2 au lieu de 198.51.100.2 (corrigée) ; clavier de la console en QWERTY.
-J6(30/11) : Génération de la clé partagée ; Bitwarden installé pour la gestion des mots de passe de comme de PSK(Pre-Shared Key) ; FW-SIEGE : phase 1 et phase 2 & FW-clinique : phase 1 et phase 2 configurées ; Règles IPsec établi ; connection établi entre les deux pare-feu.
+J6(30/11) J4: Génération de la clé partagée ; Bitwarden installé pour la gestion des mots de passe de comme de PSK(Pre-Shared Key) ; FW-SIEGE : phase 1 et phase 2 & FW-clinique : phase 1 et phase 2 configurées ; Règles IPsec établi ; connection établi entre les deux pare-feu.
 Problème : mot de passe de pfsense oublié ; réparée à travers la console en tappant 3 et actualiser le mot de passe.
-
+J7(02/11) J5: ping PC-CLINIQUE vers 10.20.10.1 à travers le tunnel (0 % de perte), traceroute en 2 sauts (10.21.10.1 puis 10.20.10.1), capture du trafic ESP sur le WAN (2 SPI, seq 1 à 5, aucun ICMP lisible), compteurs IPsec relevés, configurations exportées.
