@@ -10,5 +10,6 @@ Problèmes : adaptateur Windows VMnet3 en .1 (conflit, corrigé en .2) ; passere
 J6(30/11) J4: Génération de la clé partagée ; Bitwarden installé pour la gestion des mots de passe de comme de PSK(Pre-Shared Key) ; FW-SIEGE : phase 1 et phase 2 & FW-clinique : phase 1 et phase 2 configurées ; Règles IPsec établi ; connection établi entre les deux pare-feu.
 Problèmes : mot de passe de pfsense oublié ; réparée à travers la console en tappant 3 et actualiser le mot de passe.
 J7(02/11) J5: ping PC-CLINIQUE vers 10.20.10.1 à travers le tunnel (0 % de perte), traceroute en 2 sauts (10.21.10.1 puis 10.20.10.1), capture du trafic ESP sur le WAN (2 SPI, seq 1 à 5, aucun ICMP lisible), compteurs IPsec relevés, configurations exportées.
-J8(03/11) J6: Fait : alias, matrice des flux sur FW-CLINIQUE (règles 1 à 7 + NTP), flux autorisés testés (ping et HTTPS siège, web), flux interdit bloqué et journalisé (nc port 4444, règle « Refus final »).
+J8(03/11) J6: alias, matrice des flux sur FW-CLINIQUE (règles 1 à 7 + NTP), flux autorisés testés (ping et HTTPS siège, web), flux interdit bloqué et journalisé (nc port 4444, règle « Refus final »).
 Problèmes : NTP bloqué (autorisé ensuite).
+J8(04/12) J6+J7: matrice appliquée sur les deux sites, tunnel retesté.
