@@ -9,7 +9,9 @@ J5(27/11) : FW-CLINIQUE configurée (WAN, LAN, hostname, DNS), sortie Internet v
 Problèmes : adaptateur Windows VMnet3 en .1 (conflit, corrigé en .2) ; passerelle saisie en 192.51.100.2 au lieu de 198.51.100.2 (corrigée) ; clavier de la console en QWERTY.
 J6(30/11) J4: Génération de la clé partagée ; Bitwarden installé pour la gestion des mots de passe de comme de PSK(Pre-Shared Key) ; FW-SIEGE : phase 1 et phase 2 & FW-clinique : phase 1 et phase 2 configurées ; Règles IPsec établi ; connection établi entre les deux pare-feu.
 Problèmes : mot de passe de pfsense oublié ; réparée à travers la console en tappant 3 et actualiser le mot de passe.
-J7(02/11) J5: ping PC-CLINIQUE vers 10.20.10.1 à travers le tunnel (0 % de perte), traceroute en 2 sauts (10.21.10.1 puis 10.20.10.1), capture du trafic ESP sur le WAN (2 SPI, seq 1 à 5, aucun ICMP lisible), compteurs IPsec relevés, configurations exportées.
+J7(02/12) J5: ping PC-CLINIQUE vers 10.20.10.1 à travers le tunnel (0 % de perte), traceroute en 2 sauts (10.21.10.1 puis 10.20.10.1), capture du trafic ESP sur le WAN (2 SPI, seq 1 à 5, aucun ICMP lisible), compteurs IPsec relevés, configurations exportées.
 J8(03/11) J6: alias, matrice des flux sur FW-CLINIQUE (règles 1 à 7 + NTP), flux autorisés testés (ping et HTTPS siège, web), flux interdit bloqué et journalisé (nc port 4444, règle « Refus final »).
-Problèmes : NTP bloqué (autorisé ensuite).
-J8(04/12) J6+J7: matrice appliquée sur les deux sites, tunnel retesté.
+ J9(05/12) J7: Suricata installé sur FW-SIEGE (interface WAN, Legacy Mode, Block Offenders, Kill States, Which IP to Block = SRC, pass list ASSAS_PASS basée sur l'alias PASSLIST, règles ET Open emerging-scan) ; Test nmap depuis Kali (198.51.100.66) vers FW-SIEGE : alerte Suricata et blocage de Kali.
+- Problèmes : RAM de FW-SIEGE passée de 1 à 2 Go ; règles ET Open à télécharger avant de pouvoir choisir les catégories ; Which IP to Block sur BOTH corrigé en SRC ; pass list non assignée au départ (default) corrigée en ASSAS_PASS ; Kill States décoché corrigé;NTP bloqué (autorisé ensuite).
+J10(06/12) J8: matrice appliquée sur les deux sites ; tunnel retesté ; NSG limité à mon IP ; Docker installé, alias SOC_SRV mis à jour ; VM arrêtée.
+
