@@ -14,4 +14,6 @@ J8(03/11) J6: alias, matrice des flux sur FW-CLINIQUE (règles 1 à 7 + NTP), fl
  J9(05/12) J7: Suricata installé sur FW-SIEGE (interface WAN, Legacy Mode, Block Offenders, Kill States, Which IP to Block = SRC, pass list ASSAS_PASS basée sur l'alias PASSLIST, règles ET Open emerging-scan) ; Test nmap depuis Kali (198.51.100.66) vers FW-SIEGE : alerte Suricata et blocage de Kali.
 - Problèmes : RAM de FW-SIEGE passée de 1 à 2 Go ; règles ET Open à télécharger avant de pouvoir choisir les catégories ; Which IP to Block sur BOTH corrigé en SRC ; pass list non assignée au départ (default) corrigée en ASSAS_PASS ; Kill States décoché corrigé;NTP bloqué (autorisé ensuite).
 J10(06/12) J8: matrice appliquée sur les deux sites ; tunnel retesté ; NSG limité à mon IP ; Docker installé, alias SOC_SRV mis à jour ; VM arrêtée.
+10 (06/12) J9 : Ollama en conteneur sur SOC-SRV ; qwen3:4b mesuré à 90 s puis 67 s (> 60 s), remplacé par qwen3:1.7b (15,6 s au chargement, 0,6 s ensuite sur un prompt court). Explication en français testée sur une alerte SSH simulée.
+- Problèmes : SOC-SRV en B4as v2 (burstable) ; IP de la box changée (NSG à mettre à jour) ; connexion SSH coupée (Connection reset).
 
