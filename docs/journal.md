@@ -16,4 +16,5 @@ J8(03/11) J6: alias, matrice des flux sur FW-CLINIQUE (règles 1 à 7 + NTP), fl
 J10(06/12) J8: matrice appliquée sur les deux sites ; tunnel retesté ; NSG limité à mon IP ; Docker installé, alias SOC_SRV mis à jour ; VM arrêtée.
 10 (06/12) J9 : Ollama en conteneur sur SOC-SRV ; qwen3:4b mesuré à 90 s puis 67 s (> 60 s), remplacé par qwen3:1.7b (15,6 s au chargement, 0,6 s ensuite sur un prompt court). Explication en français testée sur une alerte SSH simulée.
 - Problèmes : SOC-SRV en B4as v2 (burstable) ; IP de la box changée (NSG à mettre à jour) ; connexion SSH coupée (Connection reset).
+J11 (07/12) J10:politique de sécurité rédigée.
 
