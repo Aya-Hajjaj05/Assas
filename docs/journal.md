@@ -17,4 +17,5 @@ J10(06/12) J8: matrice appliquée sur les deux sites ; tunnel retesté ; NSG lim
 10 (06/12) J9 : Ollama en conteneur sur SOC-SRV ; qwen3:4b mesuré à 90 s puis 67 s (> 60 s), remplacé par qwen3:1.7b (15,6 s au chargement, 0,6 s ensuite sur un prompt court). Explication en français testée sur une alerte SSH simulée.
 - Problèmes : SOC-SRV en B4as v2 (burstable) ; IP de la box changée (NSG à mettre à jour) ; connexion SSH coupée (Connection reset).
 J11 (07/12) J10:politique de sécurité rédigée.
+J12 (08/12) J11: Wazuh 4.14 déployé en Docker (single-node) sur SOC-SRV, certificats générés, tableau de bord ouvert par tunnel SSH, port 514/udp vérifié
 
