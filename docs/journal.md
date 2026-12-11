@@ -18,6 +18,6 @@ J10(06/12) J8: matrice appliquée sur les deux sites ; tunnel retesté ; NSG lim
 - Problèmes : SOC-SRV en B4as v2 (burstable) ; IP de la box changée (NSG à mettre à jour) ; connexion SSH coupée (Connection reset).
 J11 (07/12) J10:politique de sécurité rédigée.
 J12 (08/12) J11: Wazuh 4.14 déployé en Docker (single-node) sur SOC-SRV, certificats générés, tableau de bord ouvert par tunnel SSH, port 514/udp vérifié
-J13 (11/12) J12:réception syslog activée dans Wazuh (UDP 514), règle locale 100200 pour Suricata testée avec wazuh-logtest (T1046, niveau 10).
-- Problèmes : regex de la règle rejetée par Wazuh (erreur 5107), règle simplifiée sur le mot « suricata » ; éditeur web refusait l'enregistrement, fichier écrit depuis la VM.
+J13 (11/12) J12:réception syslog activée dans Wazuh (UDP 514), règle locale 100200 pour Suricata testée avec wazuh-logtest (T1046, niveau 10) ; réception syslog activée dans Wazuh, règle locale 100200 testée ; alertes Suricata de FW-SIEGE reçues dans Wazuh avec T1046 (level 10).
+- Problèmes : regex de la règle rejetée par Wazuh (erreur 5107), règle simplifiée sur le mot « suricata » ; éditeur web refusait l'enregistrement, fichier écrit depuis la VM ; regex de la règle rejetée (erreur 5107), règle simplifiée sur le mot « suricata » ; règle NSG Syslog avec le mauvais port (330 au lieu de 514), corrigée ; éditeur web refusant l'enregistrement, fichier écrit depuis la VM.
 
