@@ -15,7 +15,7 @@ J8(03/11) J6: alias, matrice des flux sur FW-CLINIQUE (règles 1 à 7 + NTP), fl
 Problèmes : RAM de FW-SIEGE passée de 1 à 2 Go ; règles ET Open à télécharger avant de pouvoir choisir les catégories ; Which IP to Block sur BOTH corrigé en SRC ; pass list non assignée au départ (default) corrigée en ASSAS_PASS ; Kill States décoché corrigé;NTP bloqué (autorisé ensuite).
 J10(06/12) J8: matrice appliquée sur les deux sites ; tunnel retesté ; NSG limité à mon IP ; Docker installé, alias SOC_SRV mis à jour ; VM arrêtée.
 10 (06/12) J9 : Ollama en conteneur sur SOC-SRV ; qwen3:4b mesuré à 90 s puis 67 s (> 60 s), remplacé par qwen3:1.7b (15,6 s au chargement, 0,6 s ensuite sur un prompt court). Explication en français testée sur une alerte SSH simulée.
-- Problèmes : SOC-SRV en B4as v2 (burstable) ; IP de la box changée (NSG à mettre à jour) ; connexion SSH coupée (Connection reset).
+Problèmes : SOC-SRV en B4as v2 (burstable) ; IP de la box changée (NSG à mettre à jour) ; connexion SSH coupée (Connection reset).
 J11 (07/12) J10:politique de sécurité rédigée.
 J12 (08/12) J11: Wazuh 4.14 déployé en Docker (single-node) sur SOC-SRV, certificats générés, tableau de bord ouvert par tunnel SSH, port 514/udp vérifié
 J13 (11/12) J12:réception syslog activée dans Wazuh (UDP 514), règle locale 100200 pour Suricata testée avec wazuh-logtest (T1046, niveau 10) ; réception syslog activée dans Wazuh, règle locale 100200 testée ; alertes Suricata de FW-SIEGE reçues dans Wazuh avec T1046 (level 10).
