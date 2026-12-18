@@ -42,4 +42,4 @@
 | KALI-01 externe | 198.51.100.66/24 | 198.51.100.2 | 1.1.1.1 | fait |
 | KALI-01 interne | 10.21.10.50/24 | – | – | prévu (S2) |
 | SOC-SRV (Azure), IP privée | 172.16.0.4 | gérée par Azure | gérée par Azure | fait |
-| SOC-SRV (Azure), IP publique | 9.205.x.x (statique, à confirmer) | – | – | fait |
+| SOC-SRV (Azure), IP publique | 9.205.x.x (statique) | – | – | fait |
